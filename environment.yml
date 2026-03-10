@@ -1,0 +1,17 @@
+name: boltz2-openfe
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python>=3.10
+  - openmm
+  - pdbfixer
+  - rdkit
+  - openbabel
+  - ambertools
+  - acpype
+  - openfe
+  - pytest
+  - pip
+  - pip:
+    - propka
